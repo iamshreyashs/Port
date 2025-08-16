@@ -1,0 +1,41 @@
+{% extends 'index.html' %}
+{% load static %}
+
+{% block title %}Contact | Shreyash Srivastava{% endblock %}
+
+{% block extrahead %}
+  <link rel="stylesheet" href="{% static 'css/contact.css' %}" />
+  <style>
+    .contact-page{
+      min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+      padding:2rem 1rem;gap:1.25rem;text-align:center
+    }
+    .contact-page h1{margin:0;font-size:clamp(1.6rem,2.5vw,2.2rem);font-weight:700}
+    .contact-card{
+      width:100%;max-width:560px;background:#fff;padding:1.5rem 1.25rem;border:1px solid rgba(0,0,0,.08);
+      border-radius:12px;box-shadow:0 6px 22px rgba(0,0,0,.06);text-align:left
+    }
+    .contact-card p{margin:.5rem 0;line-height:1.5}
+    .contact-card a{text-decoration:none}
+    .contact-card a:hover{text-decoration:underline}
+  </style>
+{% endblock %}
+
+
+{% block content %}
+<section class="contact-page">
+  <h1>Get in Touch</h1>
+
+  <!-- Details box -->
+  <div class="contact-card">
+    <p><strong>Name:</strong> Shreyash Srivastava</p>
+    <p><strong>Location:</strong> Lucknow, India</p>
+    <p><strong>Phone:</strong> <a href="tel:+916393847074">+91 63938 47074</a></p>
+    <p><strong>Email:</strong> <a href="mailto:workwithsrivastavashreyash@gmail.com">workwithsrivastavashreyash@gmail.com</a></p>
+    <p><strong>Links:</strong>
+      <a href="https://www.linkedin.com/in/iamshreyashs" target="_blank" rel="noopener">LinkedIn</a> |
+      <a href="https://github.com/iamshreyashs" target="_blank" rel="noopener">GitHub</a>
+    </p>
+  </div>
+</section>
+{% endblock %}

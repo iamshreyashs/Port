@@ -1,0 +1,59 @@
+/* Page centering */
+.contact-page {
+  min-height: 70vh;                 /* helps it cover ~half page or more */
+  display: flex;
+  flex-direction: column;
+  align-items: center;              /* center horizontally */
+  justify-content: center;          /* center vertically */
+  padding: 2rem 1rem;
+  gap: 1.25rem;
+  text-align: center;               /* center the heading */
+}
+
+/* Heading */
+.contact-page h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 700;
+}
+
+/* Details box */
+.contact-card {
+  width: 100%;
+  max-width: 560px;                 /* nice, readable width */
+  background: #ffffff;
+  padding: 1.5rem 1.25rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+  box-shadow: 0 6px 22px rgba(0,0,0,0.06);
+  text-align: left;                 /* left-align content inside the box for readability */
+}
+
+/* Spacing inside the box */
+.contact-card p {
+  margin: 0.5rem 0;
+  line-height: 1.5;
+}
+
+/* Links */
+.contact-card a {
+  color: #0b5fff;
+  text-decoration: none;
+}
+.contact-card a:hover,
+.contact-card a:focus {
+  text-decoration: underline;
+  outline: none;
+}
+
+/* Optional: dark mode friendly (if your site supports it) */
+@media (prefers-color-scheme: dark) {
+  .contact-card {
+    background: #121212;
+    border-color: rgba(255,255,255,0.12);
+    box-shadow: 0 6px 22px rgba(0,0,0,0.5);
+  }
+  .contact-card a {
+    color: #77aaff;
+  }
+}
